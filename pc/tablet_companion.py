@@ -30,8 +30,9 @@ PREVIEW_QUALITY_PRESETS = {
     "Performance": (640, 42),
     "Balanced": (960, 58),
     "High detail": (1280, 76),
+    "Highest detail": (1920, 90),
 }
-PREVIEW_FPS_OPTIONS = (5, 10, 15, 20, 30)
+PREVIEW_FPS_OPTIONS = (5, 10, 15, 20, 30, 60)
 
 
 def app_data_dir() -> Path:

@@ -320,7 +320,7 @@ async def connect_to_phone(
         executor = ThreadPoolExecutor(max_workers=1, thread_name_prefix="Stylink-Capture")
         loop = asyncio.get_running_loop()
         capture = None
-        interval = 1.0 / max(1, min(30, int(getattr(args, "preview_fps", 15))))
+        interval = 1.0 / max(1, min(60, int(getattr(args, "preview_fps", 15))))
         max_width = max(320, min(1920, int(getattr(args, "preview_max_width", 960))))
         quality = max(30, min(90, int(getattr(args, "preview_quality", 58))))
         next_frame_at = loop.time()
