@@ -47,7 +47,7 @@ class TetherDiscoveryTests(unittest.TestCase):
             candidates = find_gateway_candidates()
         self.assertEqual([candidate.address for candidate in candidates], ["192.168.42.129"])
         self.assertIn("Get-NetIPConfiguration", run.call_args.args[0][-1])
-        self.assertEqual(run.call_args.kwargs["timeout"], 5)
+        self.assertEqual(run.call_args.kwargs["timeout"], 15)
         self.assertEqual(run.call_args.kwargs["creationflags"], getattr(subprocess, "CREATE_NO_WINDOW", 0))
 
 

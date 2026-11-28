@@ -71,7 +71,7 @@ def find_gateway_candidates() -> list[GatewayCandidate]:
         ["powershell.exe", "-NoLogo", "-NoProfile", "-NonInteractive", "-Command", script],
         capture_output=True,
         text=True,
-        timeout=5,
+        timeout=15,
         check=True,
         creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0),
     )
